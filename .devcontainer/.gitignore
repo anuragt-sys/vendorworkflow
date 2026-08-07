@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+vendor_onboarding.db
+.streamlit/secrets.toml
